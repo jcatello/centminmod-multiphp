@@ -295,7 +295,7 @@ phpinstall() {
   systemctl enable php74-php-fpm
   echo
   echo "status php74-php-fpm service"
-  systemctl status php74-php-fpm
+  systemctl status php74-php-fpm --no-pager -l
   echo
   echo "command shortcuts"
   echo "phpincphp74 - edit /usr/local/nginx/conf/php74-remi.conf include file"

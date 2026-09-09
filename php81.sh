@@ -295,7 +295,7 @@ phpinstall() {
   systemctl enable php81-php-fpm
   echo
   echo "status php81-php-fpm service"
-  systemctl status php81-php-fpm
+  systemctl status php81-php-fpm --no-pager -l
   echo
   echo "command shortcuts"
   echo "phpincphp81 - edit /usr/local/nginx/conf/php81-remi.conf include file"

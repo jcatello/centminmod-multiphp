@@ -377,7 +377,7 @@ phpinstall() {
   systemctl enable php85-php-fpm
   echo
   echo "status php85-php-fpm service"
-  systemctl status php85-php-fpm
+  systemctl status php85-php-fpm --no-pager -l
   echo
   echo "command shortcuts"
   echo "phpincphp85 - edit /usr/local/nginx/conf/php85-remi.conf include file"

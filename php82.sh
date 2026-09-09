@@ -295,7 +295,7 @@ phpinstall() {
   systemctl enable php82-php-fpm
   echo
   echo "status php82-php-fpm service"
-  systemctl status php82-php-fpm
+  systemctl status php82-php-fpm --no-pager -l
   echo
   echo "command shortcuts"
   echo "phpincphp82 - edit /usr/local/nginx/conf/php82-remi.conf include file"

@@ -295,7 +295,7 @@ phpinstall() {
   systemctl enable php83-php-fpm
   echo
   echo "status php83-php-fpm service"
-  systemctl status php83-php-fpm
+  systemctl status php83-php-fpm --no-pager -l
   echo
   echo "command shortcuts"
   echo "phpincphp83 - edit /usr/local/nginx/conf/php83-remi.conf include file"
