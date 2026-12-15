@@ -23,15 +23,16 @@ FPMBIN="/opt/remi/${PHP}/root/usr/sbin/php-fpm"
 TEMPLATE='/bigscoots/wpo/phpfpm/templates/php-version-pool.conf.template'
 
 # php86-php-<name>. "a|b" means the first one Remi has. Not every extension
-# exists for a new PHP branch; the ones that don't are listed and skipped.
-extensions='fpm devel embedded mysqlnd bcmath enchant gd pecl-geoip gmp
+# exists for a new PHP branch; the ones that don't are listed and skipped (Dec
+# 2026: no imap or mysql for 8.6). opcache is built into PHP, no package.
+extensions='fpm devel embedded mysqlnd bcmath enchant gd rlerdorf-geoip gmp
   pecl-igbinary pecl-igbinary-devel
   pecl-imagick-im6|pecl-imagick|pecl-imagick-im7
   pecl-imagick-im6-devel|pecl-imagick-devel|pecl-imagick-im7-devel
   imap|pecl-imap intl pecl-json-post ldap pecl-mailparse mbstring
   mcrypt|pecl-mcrypt pecl-memcache pecl-memcached pecl-mysql pdo-dblib
   pspell|pecl-pspell pecl-redis6|pecl-redis5|pecl-redis snmp soap tidy xml
-  xmlrpc|pecl-xmlrpc pecl-zip|zip opcache sodium brotli zstd zstd-devel process'
+  xmlrpc|pecl-xmlrpc pecl-zip|zip sodium brotli zstd zstd-devel process'
 
 # extensions that must load or the install is a failure
 required_modules=(mysqli pdo_mysql curl dom xml simplexml mbstring gd intl
